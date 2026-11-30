@@ -10,7 +10,7 @@ The question going around the security industry in Korea right now is probably "
 
 The Financial Services Commission (FSC) alone counted 16 firms and about 100,000 records between late September and mid-October (as of October 14). Since then KB Kookmin has revised its count upward and Daishin Securities has reported another 38,000-plus customers, so the real total is larger. This post puts together, from public articles and analysis reports, where the incident started and how it unfolded. Quite a few numbers and explanations differ between reports, and where they do, I have said so rather than picking one.
 
-## What happened over one month
+## What happened from late September
 
 It started on the last weekend of September. Early on September 27, Hyundai Capital's loan-agent page was attacked for 24 minutes. The company did not catch it in-house and only noticed five days later. That afternoon Welcome Savings Bank was hit, that night attacks on KB Kookmin Bank began, and the next evening it was Shinhan Bank's turn.
 
