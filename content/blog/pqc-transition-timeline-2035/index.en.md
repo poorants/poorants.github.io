@@ -6,6 +6,8 @@ tags = ["security", "cryptography", "post-quantum", "compliance", "tls"]
 description = "NIST IR 8547, the US executive order, EU and UK roadmaps, Korea's KCMVP schedule and amended Quantum Act: scattered PQC deadlines on one timeline."
 +++
 
+> Added 2026-12-28: what has changed since this post is in [the revised post-quantum timeline](/en/blog/pqc-2031-update/).
+
 The one-page notice that Korea's National Intelligence Service (NIS) posted on September 1 contains a single table. The NIS runs Korea's cryptographic module validation program (KCMVP), and the key encapsulation (KEM) column of that table reads: "validation targets selected January 2027 (planned), validation begins January 2028, mandatory inclusion January 2029." The footnote below the table is two lines long. When validation begins, a "hybrid scheme" that combines the new algorithm with a public-key algorithm already on the validation list must be implemented, and the mandate covers "every cryptographic module that includes public-key cryptographic functions."
 
 Similar documents arrived one after another the same autumn. On October 27, NIST published the final version of IR 8547, its report on the transition to post-quantum cryptography (PQC). On November 20, an amendment to Korea's Quantum Act (the Act on the Promotion of Quantum Science, Technology and Industry) takes effect, adding a new definition of "quantum security." Taken one at a time, each is just an agency notice. Put the dates on one line, though, and the picture changes. 2035 is a distant target, but the interim deadlines in front of it already fall within the next four to five years.
